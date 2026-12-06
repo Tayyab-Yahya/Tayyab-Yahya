@@ -34,19 +34,19 @@ I'm a **Computer Science student** who enjoys turning ideas into working softwar
 ## ⚡ Tech Stack
 ### 👨‍💻 Languages
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,c,python,js,css,html" />
 </p>
 
 ### 🌐 Full-Stack Development
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=react,nodejs,express,tailwind,bootstrap" />
 </p>
 
 ### 🗄️ Databases
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=mongodb,mysql" />
 </p>
 
@@ -58,7 +58,7 @@ I'm a **Computer Science student** who enjoys turning ideas into working softwar
 
 ### 🛠️ Tools & Networking
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman" />
 </p>
 
@@ -168,9 +168,21 @@ Advanced AI
 # 🐍 My Contributions
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake.svg" />
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/Tayyab-Yahya/Tayyab-Yahya/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/Tayyab-Yahya/Tayyab-Yahya/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      alt="github contribution grid snake animation"
+      src="https://raw.githubusercontent.com/Tayyab-Yahya/Tayyab-Yahya/output/github-contribution-grid-snake.svg"
+    />
+  </picture>
 </p>
-
 ---
 
 # 💭 A Little About Me
